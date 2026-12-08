@@ -1,33 +1,38 @@
-# Hotel Management
+# Kitchen Game | Recipes and delivery
 
-A Unity hotel management project. The original folder references Reyansh (YT); attribution and asset ownership should be checked before reuse.
+A kitchen game project with timed recipe orders, ingredient matching and delivery feedback. The source folder identifies it as a tutorial project associated with Reyansh (YT).
 
-**Engine:** Unity 2022.3.11f1 · **Language:** C#
+**Unity 2022.3.11f1** · **C#** · **Game development prototype**
 
 ## Gameplay
 
-No matching screen recording was found in the supplied Captures folder.
+No gameplay recording was available in the supplied captures.
 
-## Open the project
+The recordings were captured in the Unity Editor.
 
-1. Install Unity Hub and Unity Editor **2022.3.11f1**.
-2. Clone this repository with Git LFS installed: `git lfs install` followed by `git clone <repository-url>`.
-3. In Unity Hub, choose **Add project from disk** and select the cloned folder.
-4. Open a project scene from the list below and press Play. Unity will import the assets on first launch.
+## Code highlights
 
-## Scenes
+- **[Recipe queue](Assets/_Assets/Scripts/DeliveryManager.cs)** — Spawns waiting recipes on a timer while the game is active, with a cap on the number of pending orders.
+- **[Order validation](Assets/_Assets/Scripts/DeliveryManager.cs)** — Compares the ingredients on a plate against waiting recipes and raises success or failure events.
+- **[Game flow](Assets/_Assets/Scripts/KitchenGameManager.cs)** — Coordinates game states used by the kitchen and delivery systems.
 
-- `Assets/Scenes/GameMenuScene.unity`
-- `Assets/Scenes/GameScene.unity`
-- `Assets/Scenes/LoadingScene.unity`
+These links point to the actual implementation, making it easy to explore the mechanics in context.
 
-## Project structure
+## Open in Unity
 
-- `Assets/` — scenes, scripts, and game assets
-- `Packages/` — Unity package manifest and lock file
-- `ProjectSettings/` — editor and project configuration
-- `media/` — available screen recordings
+1. Install Unity Hub, Unity **2022.3.11f1**, and [Git LFS](https://git-lfs.com/).
+2. Run `git lfs install`, then clone this repository.
+3. Add the cloned directory in Unity Hub and allow Unity to import its assets.
+4. Open `Assets/Scenes/GameMenuScene.unity` and press Play.
 
-## Assets and attribution
+## Repository layout
 
-This project may contain third-party or tutorial assets. Check the included asset licenses and permissions before redistributing or reusing them.
+- `Assets/` — C# scripts, scenes, prefabs and game assets
+- `Packages/` — Unity package configuration
+- `ProjectSettings/` — Unity project and build settings
+
+## Status and credits
+
+The project is shared as a learning and portfolio prototype; behaviour and full rule coverage have not been independently verified in Unity.
+> **Attribution:** The original project folder references Reyansh (YT), and the project includes Code Monkey utilities. Verify the tutorial, asset licenses and individual contributions before presenting the work as original.
+
