@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: 9ef1375d6200a7844ae0290671bdbcc5
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - tomatoPrefab: {fileID: 626894326377128876, guid: ef2561387c5e33f4998b08700c2f9a00, type: 3}
+  - counterTopPoint: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

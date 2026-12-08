@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1949ca59d0861914faa9669a6e8c35cd, type: 3}
+  m_Name: Cheese Burger WO Cabbage
+  m_EditorClassIdentifier: 
+  kitchenObjectsSOList:
+  - {fileID: 11400000, guid: 479a8ecabcfa8f24c81d6bbee789e798, type: 2}
+  - {fileID: 11400000, guid: 6f26e68d62e0db946844df3f18c50d00, type: 2}
+  - {fileID: 11400000, guid: 06aab95653d6862458ba07793ca5585c, type: 2}
+  - {fileID: 11400000, guid: 87a0b712984e0774c886317ead067e8d, type: 2}
+  RecipeName: Cheese_Burger WO Cabbage
